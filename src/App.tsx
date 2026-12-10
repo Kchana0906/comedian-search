@@ -1,10 +1,11 @@
 import './App.css'
+import { sampleComedian } from './data/comedians.ts'
 
 function App() {
   return (
     <main>
       <h1>Comedian Search</h1>
-      <p>芸人検索アプリ</p>
+      <p>{sampleComedian.name}</p>
     </main>
   )
 }
