@@ -1,12 +1,19 @@
-import './App.css'
-import { sampleComedian } from './data/comedians.ts'
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import HomePage from './pages/HomePage'
+import DetailPage from './pages/DetailPage'
+import FavoritePage from './pages/FavoritePage'
+import RegisterPage from './pages/RegisterPage'
 
 function App() {
   return (
-    <main>
-      <h1>Comedian Search</h1>
-      <p>{sampleComedian.name}</p>
-    </main>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/comedian/:id" element={<DetailPage />} />
+        <Route path="/favorites" element={<FavoritePage />} />
+        <Route path="/register" element={<RegisterPage />} />
+      </Routes>
+    </BrowserRouter>
   )
 }
 
