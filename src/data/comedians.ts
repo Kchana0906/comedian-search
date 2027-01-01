@@ -1,4 +1,5 @@
-export type MajorGenre = '漫才' | 'コント' | 'ピン'
+export const MAJOR_GENRES = ['漫才', 'コント', 'ピン'] as const
+export type MajorGenre = typeof MAJOR_GENRES[number]
 
 export type Comedian = {
   id: string
